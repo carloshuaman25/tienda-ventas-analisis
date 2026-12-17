@@ -17,8 +17,8 @@ matplotlib.use("Agg")                      # no necesita ventana
 import matplotlib.pyplot as plt
 import pandas as pd
 
-RUTA_DEFECTO = "tienda-ventas-analisis/data/ventas_simuladas.csv"
-CARPETA_SALIDA = "tienda-ventas-analisis/output"
+RUTA_DEFECTO = "data/ventas_simuladas.csv"
+CARPETA_SALIDA = "output"
 DIAS = ["Lunes", "Martes", "Miércoles", "Jueves", "Viernes", "Sábado", "Domingo"]
 ORDEN_TRAMOS = ["1-5", "6-10", "11-15", "16 o más"]
 

@@ -19,7 +19,7 @@ import numpy as np
 import pandas as pd
 
 SEMILLA = 2026                    # misma semilla = mismos datos
-RUTA_SALIDA = "tienda-ventas-analisis/data/ventas_simuladas.csv"
+RUTA_SALIDA = "data/ventas_simuladas.csv"
 INICIO = date(2026, 1, 1)
 FIN = date(2026, 6, 30)
 
