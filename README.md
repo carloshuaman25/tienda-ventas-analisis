@@ -124,6 +124,9 @@ Python (pandas, NumPy, Matplotlib), Power BI (DAX), SQLite, Git y GitHub.
 - Agregar costos por modelo para medir margen y no solo ingresos.
 - Automatizar la exportación y el análisis semanal.
 
+## Licencia
+Distribuido bajo la licencia MIT. Consulta el archivo [LICENSE](LICENSE).
+
 ## Autor
 
 **Carlos Antonio Huaman Pomiano** — estudiante de Ingeniería de Sistemas  
